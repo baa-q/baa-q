@@ -6,7 +6,7 @@
 
 ## 대표 프로젝트
 
-- 🎨 [그리네 그림방](https://github.com/baa-q/gris-art-room) — 톡톡 채우고 쓱쓱 칠하는 수채화 그림책
+- 🎨 [그리네 그림방](https://github.com/baa-q/gris-art-room) — 톡톡 채우고 쓱쓱 칠하는 컬러링북
 - 🥚 [한알](https://github.com/baa-q/hanal) — 소리 듣고 한글 익히며 알친구 키우기
 - 📌 [박규투두](https://github.com/baa-q/baaq-todo) — Windows 포스트잇 TODO
 
