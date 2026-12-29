@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo-full.svg" width="240" alt="studio.baaq"></p>
+
 # studio.baaq
 
 **실험실 & 작품 전시장** — 아이디어가 떠오르면 기록하고, 만들어 보고, 고쳐 나가는 개인 개발 공간.
