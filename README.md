@@ -12,7 +12,7 @@
 
 ## 실험실
 
-- 🎡 [박규룰렛](https://github.com/baa-q/BAAQ-ROULETTE) — 구슬 경주형 추첨기
+- 🏁 [BAAQ.PICK](https://github.com/baa-q/BAAQ-PICK) — 레이스를 통해 뽑는 게임
 - 🎮 [아내가한다](https://github.com/baa-q/anae) — 광고 속 미니게임 오락실
 - ❓ [박규퀴즈](https://github.com/baa-q/baaq-quiz) — 그림 보고 캐릭터 이름 맞히기
 
