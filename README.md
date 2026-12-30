@@ -20,5 +20,5 @@
 
 ## studio.baaq
 
-- Instagram · Threads: [@studio.baa_q](https://www.instagram.com/studio.baa_q)
+- Instagram · Threads: [@studio.baaq](https://www.instagram.com/studio.baaq)
 - Contact: studio.baaq@gmail.com
